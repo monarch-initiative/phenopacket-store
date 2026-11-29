@@ -22,20 +22,8 @@
   ],
   "hpoHeaders": [
     {
-      "hpoLabel": "Syncope",
-      "hpoId": "HP:0001279"
-    },
-    {
-      "hpoLabel": "Sudden cardiac death",
-      "hpoId": "HP:0001645"
-    },
-    {
       "hpoLabel": "Prolonged QT interval",
       "hpoId": "HP:0001657"
-    },
-    {
-      "hpoLabel": "Torsade de pointes",
-      "hpoId": "HP:0001664"
     },
     {
       "hpoLabel": "Polymorphic ventricular tachycardia",
@@ -74,32 +62,28 @@
       },
       "hpoData": [
         {
-          "type": "Na"
-        },
-        {
-          "type": "Na"
+          "type": "OnsetAge",
+          "data": "P3Y6M",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "P3Y6M"
+          "data": "P3Y6M",
+          "modifiers": []
         },
         {
-          "type": "Na"
-        },
-        {
-          "type": "OnsetAge",
-          "data": "P3Y6M"
-        },
-        {
-          "type": "Na"
+          "type": "Na",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "Congenital onset"
+          "data": "Congenital onset",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "P1Y6M"
+          "data": "P1Y6M",
+          "modifiers": []
         }
       ]
     },
@@ -118,35 +102,31 @@
         "OMIM:220400"
       ],
       "alleleCountMap": {
-        "c477_1GtoA_KCNQ1_NM_000218v3": 1,
-        "c520CtoT_KCNQ1_NM_000218v3": 1
+        "c520CtoT_KCNQ1_NM_000218v3": 1,
+        "c477_1GtoA_KCNQ1_NM_000218v3": 1
       },
       "hpoData": [
         {
-          "type": "Na"
+          "type": "OnsetAge",
+          "data": "P1M2D",
+          "modifiers": []
         },
         {
-          "type": "Na"
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "P1M2D"
+          "data": "Congenital onset",
+          "modifiers": []
         },
         {
-          "type": "Na"
-        },
-        {
-          "type": "Na"
-        },
-        {
-          "type": "Na"
-        },
-        {
-          "type": "OnsetAge",
-          "data": "Congenital onset"
-        },
-        {
-          "type": "Na"
+          "type": "Na",
+          "modifiers": []
         }
       ]
     },
@@ -169,64 +149,32 @@
       },
       "hpoData": [
         {
-          "type": "Na"
+          "type": "OnsetAge",
+          "data": "P1D",
+          "modifiers": []
         },
         {
-          "type": "Na"
+          "type": "Na",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "P1D"
-        },
-        {
-          "type": "Na"
-        },
-        {
-          "type": "Na"
+          "data": "P1D",
+          "modifiers": []
         },
         {
           "type": "OnsetAge",
-          "data": "P1D"
+          "data": "Congenital onset",
+          "modifiers": []
         },
         {
-          "type": "OnsetAge",
-          "data": "Congenital onset"
-        },
-        {
-          "type": "Na"
+          "type": "Na",
+          "modifiers": []
         }
       ]
     }
   ],
   "hgvsVariants": {
-    "c477_1GtoA_KCNQ1_NM_000218v3": {
-      "assembly": "hg38",
-      "chr": "chr11",
-      "position": 2528019,
-      "refAllele": "G",
-      "altAllele": "A",
-      "symbol": "KCNQ1",
-      "hgncId": "HGNC:6294",
-      "hgvs": "c.477+1G>A",
-      "transcript": "NM_000218.3",
-      "gHgvs": "NC_000011.10:g.2528019G>A",
-      "pHgvs": "NP_000209.2:p.?",
-      "variantKey": "c477_1GtoA_KCNQ1_NM_000218v3"
-    },
-    "c1097GtoA_KCNQ1_NM_000218v3": {
-      "assembly": "hg38",
-      "chr": "chr11",
-      "position": 2585276,
-      "refAllele": "G",
-      "altAllele": "A",
-      "symbol": "KCNQ1",
-      "hgncId": "HGNC:6294",
-      "hgvs": "c.1097G>A",
-      "transcript": "NM_000218.3",
-      "gHgvs": "NC_000011.10:g.2585276G>A",
-      "pHgvs": "NP_000209.2:p.(Arg366Gln)",
-      "variantKey": "c1097GtoA_KCNQ1_NM_000218v3"
-    },
     "c520CtoT_KCNQ1_NM_000218v3": {
       "assembly": "hg38",
       "chr": "chr11",
@@ -254,12 +202,41 @@
       "gHgvs": "NC_000011.10:g.2572057G>A",
       "pHgvs": "NP_000209.2:p.(Arg243His)",
       "variantKey": "c728GtoA_KCNQ1_NM_000218v3"
+    },
+    "c1097GtoA_KCNQ1_NM_000218v3": {
+      "assembly": "hg38",
+      "chr": "chr11",
+      "position": 2585276,
+      "refAllele": "G",
+      "altAllele": "A",
+      "symbol": "KCNQ1",
+      "hgncId": "HGNC:6294",
+      "hgvs": "c.1097G>A",
+      "transcript": "NM_000218.3",
+      "gHgvs": "NC_000011.10:g.2585276G>A",
+      "pHgvs": "NP_000209.2:p.(Arg366Gln)",
+      "variantKey": "c1097GtoA_KCNQ1_NM_000218v3"
+    },
+    "c477_1GtoA_KCNQ1_NM_000218v3": {
+      "assembly": "hg38",
+      "chr": "chr11",
+      "position": 2528019,
+      "refAllele": "G",
+      "altAllele": "A",
+      "symbol": "KCNQ1",
+      "hgncId": "HGNC:6294",
+      "hgvs": "c.477+1G>A",
+      "transcript": "NM_000218.3",
+      "gHgvs": "NC_000011.10:g.2528019G>A",
+      "pHgvs": "NP_000209.2:p.?",
+      "variantKey": "c477_1GtoA_KCNQ1_NM_000218v3"
     }
   },
   "structuralVariants": {},
+  "intergenicVariants": {},
   "phetoolsSchemaVersion": "0.2",
   "hpoVersion": "2025-10-22",
-  "cohortAcronym": "JLNS1",
+  "cohortAcronym": "KCNQ1_JLNS1",
   "curationHistory": [
     {
       "orcid": "0000-0002-0736-9199",
