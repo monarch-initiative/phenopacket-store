@@ -1,0 +1,202 @@
+{
+  "id": "PMID_39299377_patient_P1",
+  "subject": {
+    "id": "patient P1",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P73Y"
+      }
+    },
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0000819",
+        "label": "Diabetes mellitus"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001298",
+        "label": "Encephalopathy"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001289",
+        "label": "Confusion"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0200123",
+        "label": "Chronic hepatitis"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001945",
+        "label": "Fever"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002202",
+        "label": "Pleural effusion"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0031956",
+        "label": "Elevated circulating aspartate aminotransferase concentration"
+      },
+      "severity": {
+        "id": "HP:0012828",
+        "label": "Severe"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0032248",
+        "label": "Persistent viremia"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0410369",
+        "label": "Increased hepatitis B virus antibody level"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0012735",
+        "label": "Cough"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:5210111",
+        "label": "Tuberculosis infection"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P68Y"
+        }
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "MhuxAyOaeB6Fr0l8q5TZtuCK",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:621671",
+          "label": "Immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "patient P1",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c233TtoC_IRAK2_NM_001570v4",
+                "geneContext": {
+                  "valueId": "HGNC:6113",
+                  "symbol": "IRAK2"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_001570.4:c.233T>C"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000003.12:g.10177976T>C"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_001561.3:p.(Leu78Pro)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr3",
+                  "pos": 10177976,
+                  "ref": "T",
+                  "alt": "C"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000136",
+                  "label": "homozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:621671",
+        "label": "Immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P68Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-05T14:09:10.481325Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:39299377",
+        "description": "Severe invasive infections linked to IRAK2 immune variants."
+      }
+    ]
+  }
+}
