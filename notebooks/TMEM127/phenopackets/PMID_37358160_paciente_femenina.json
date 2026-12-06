@@ -1,0 +1,138 @@
+{
+  "id": "PMID_37358160_paciente_femenina",
+  "subject": {
+    "id": "paciente femenina ",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P65Y"
+      }
+    },
+    "sex": "FEMALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0045012",
+        "label": "Decreased urinary catecholamine concentration"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P65Y"
+        }
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "xa2oOZ1QZvCJwGA9c6d5SjHO",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:621687",
+          "label": "Pheochromocytoma/paraganglioma syndrome 8"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "paciente femenina ",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c117_120del_TMEM127_NM_017849v4",
+                "geneContext": {
+                  "valueId": "HGNC:26038",
+                  "symbol": "TMEM127"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_017849.4:c.117_120del"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000002.12:g.96265264_96265267del"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_060319.1:p.(Ile41ArgfsTer39)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr2",
+                  "pos": 96265261,
+                  "ref": "TAGAC",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:621687",
+        "label": "Pheochromocytoma/paraganglioma syndrome 8"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P65Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-05T10:30:07.143422Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:37358160",
+        "description": "[Bilateral pheochromocytoma associates with TMEM127 gene mutation. Report of one case]."
+      }
+    ]
+  }
+}
