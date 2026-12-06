@@ -1,0 +1,164 @@
+{
+  "id": "PMID_32207686_healthy_woman",
+  "subject": {
+    "id": "healthy woman",
+    "sex": "FEMALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0000121",
+        "label": "Nephrocalcinosis"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0000787",
+        "label": "Kidney stone"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:6000431",
+        "label": "Elevated urinary glycolic acid level"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:6000670",
+        "label": "Elevated urinary L-glycerate level"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0003159",
+        "label": "Hyperoxaluria"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0012404",
+        "label": "Abnormal urine citrate concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0025641",
+        "label": "Elevated circulating glycolate concentration"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "vWo9RPZ7jB4Osomxv2x2SckM",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:621642",
+          "label": "Glycolic aciduria, isolated"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "healthy woman",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c997del_HAO1_NM_017545v3",
+                "geneContext": {
+                  "valueId": "HGNC:4809",
+                  "symbol": "HAO1"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_017545.3:c.997del"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000020.11:g.7885567del"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_060015.1:p.(Leu333SerfsTer4)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr20",
+                  "pos": 7885565,
+                  "ref": "AG",
+                  "alt": "A"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000136",
+                  "label": "homozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:621642",
+        "label": "Glycolic aciduria, isolated"
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-06T06:54:07.518767Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:32207686",
+        "description": "Characterising a healthy adult with a rare HAO1 knockout to support a therapeutic strategy for primary hyperoxaluria."
+      }
+    ]
+  }
+}
