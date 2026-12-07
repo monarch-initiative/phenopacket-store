@@ -1,0 +1,166 @@
+{
+  "id": "PMID_33893736_II_1_Family_1",
+  "subject": {
+    "id": "II-1 (Family 1)",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P32Y"
+      }
+    },
+    "sex": "UNKNOWN_SEX"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0008222",
+        "label": "Female infertility"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0008232",
+        "label": "Elevated circulating follicle stimulating hormone level"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0030345",
+        "label": "Abnormal circulating luteinizing hormone concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0031101",
+        "label": "Abnormal circulating antimullerian hormone concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0025133",
+        "label": "Abnormal serum estradiol"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0033712",
+        "label": "Repeated implantation failure"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "EsD35I9F0mgimS3u0FaeKwzs",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:621770",
+          "label": "Oocyte/zygote/embryo maturation arrest 29"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "II-1 (Family 1)",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c692plus3AtoG_TBPL2_NM_199047v3",
+                "geneContext": {
+                  "valueId": "HGNC:19841",
+                  "symbol": "TBPL2"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_199047.3:c.692+3A>G"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000014.9:g.55433627T>C"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_950248.2:p.?"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr14",
+                  "pos": 55433627,
+                  "ref": "T",
+                  "alt": "C"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000136",
+                  "label": "homozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:621770",
+        "label": "Oocyte/zygote/embryo maturation arrest 29"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P29Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-07T18:30:28.511932Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:33893736",
+        "description": "A homozygous variant in TBPL2 was identified in women with oocyte maturation defects and infertility."
+      }
+    ]
+  }
+}
