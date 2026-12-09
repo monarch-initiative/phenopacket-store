@@ -1,0 +1,201 @@
+{
+  "id": "PMID_35977808_Family_1_Patient_4",
+  "subject": {
+    "id": "Family 1 Patient 4",
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0003774",
+        "label": "Stage 5 chronic kidney disease"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0000093",
+        "label": "Proteinuria"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001888",
+        "label": "Decreased total lymphocyte count"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001882",
+        "label": "Decreased total leukocyte count"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002725",
+        "label": "Systemic lupus erythematosus"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0020151",
+        "label": "Anti-dsDNA antibody positivity"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0033028",
+        "label": "Anti-U1 ribonucleoprotein antibody positivity"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0033040",
+        "label": "Anti-Sm antibody positivity"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0032264",
+        "label": "Anti-NMDA receptor antibody positivity"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0020136",
+        "label": "Anticardiolipin IgG antibody positivity"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0005421",
+        "label": "Decreased circulating complement C3 concentration"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0025300",
+        "label": "Malar rash"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0000992",
+        "label": "Cutaneous photosensitivity"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "fSA9fw566M0hYdZqw2M8AR9t",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:301172",
+          "label": "Systemic lupus erythematosus 19"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "Family 1 Patient 4",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c118GtoT_SAT1_NM_002970v4",
+                "geneContext": {
+                  "valueId": "HGNC:10540",
+                  "symbol": "SAT1"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_002970.4:c.118G>T"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000023.11:g.23783709G>T"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_002961.1:p.(Asp40Tyr)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chrX",
+                  "pos": 23783709,
+                  "ref": "G",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000134",
+                  "label": "hemizygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:301172",
+        "label": "Systemic lupus erythematosus 19"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P7Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-09T13:18:27.267332Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:35977808",
+        "description": "Loss-of-function variants in SAT1 cause X-linked childhood-onset systemic lupus erythematosus."
+      }
+    ]
+  }
+}
