@@ -1,0 +1,190 @@
+{
+  "id": "PMID_43123403_patient",
+  "subject": {
+    "id": "patient",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P7Y6M"
+      }
+    },
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0001263",
+        "label": "Global developmental delay"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0040214",
+        "label": "Abnormal circulating insulin concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0031508",
+        "label": "Abnormal circulating thyroid hormone concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0040217",
+        "label": "Elevated hemoglobin A1c"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P7Y6M"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0030794",
+        "label": "Abnormal circulating C-peptide concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0025691",
+        "label": "Impaired fasting glucose"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P7Y6M"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002910",
+        "label": "Elevated circulating hepatic transaminase concentration"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0040270",
+        "label": "Impaired glucose tolerance"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "rutaYEPGDGlc4oCgKn7k60J7",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:125851",
+          "label": "MODY, type II"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "patient",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c650AtoT_GCK_NM_000162v5",
+                "geneContext": {
+                  "valueId": "HGNC:4195",
+                  "symbol": "GCK"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_000162.5:c.650A>T"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000007.14:g.44149789T>A"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_000153.1:p.(Asp217Val)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr7",
+                  "pos": 44149789,
+                  "ref": "T",
+                  "alt": "A"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:125851",
+        "label": "MODY, type II"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P7Y6M"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-10T18:12:15.992956Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:43123403",
+        "description": "Functional characterization of a novel glucokinase (GCK) variant associated with MODY2 in a Chinese patient."
+      }
+    ]
+  }
+}
