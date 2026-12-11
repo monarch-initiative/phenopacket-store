@@ -1,0 +1,226 @@
+{
+  "id": "PMID_43120543_Case_presentation",
+  "subject": {
+    "id": "Case presentation",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P53Y"
+      }
+    },
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:6000500",
+        "label": "Extremities cold to touch"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0100310",
+        "label": "Epidural hemorrhage"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002063",
+        "label": "Rigidity"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0011703",
+        "label": "Sinus tachycardia"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0033438",
+        "label": "Elevated circulating myoglobin concentration"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0030235",
+        "label": "Extremely elevated creatine kinase"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002153",
+        "label": "Hyperkalemia"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0005967",
+        "label": "Mixed respiratory and metabolic acidosis"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002047",
+        "label": "Malignant hyperthermia"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "TtkXz8VO8sDIrJAwDYguhKJs",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:145600",
+          "label": "Malignant hyperthermia susceptibility 1"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "Case presentation",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c7108_7109delinsAAGCC_RYR1_NM_000540v3",
+                "geneContext": {
+                  "valueId": "HGNC:10483",
+                  "symbol": "RYR1"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_000540.3:c.7108_7109delinsAAGCC"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000019.10:g.38499715_38499716delinsAAGCC"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_000531.2:p.(Gly2370delinsLysPro)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr19",
+                  "pos": 38499715,
+                  "ref": "GG",
+                  "alt": "AAGCC"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:145600",
+        "label": "Malignant hyperthermia susceptibility 1"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P53Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-10T18:19:16.662852Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-09-01",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:43120543",
+        "description": "De novo RYR1 variant c.7108_7109delinsAAGCC (p.Gly2370delinsLysPro) causes life-threatening malignant hyperthermia: reclassification from VUS to pathogenic."
+      }
+    ]
+  }
+}
