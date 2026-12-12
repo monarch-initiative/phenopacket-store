@@ -1,0 +1,161 @@
+{
+  "id": "PMID_30885847_man",
+  "subject": {
+    "id": "man",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P32Y"
+      }
+    },
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0100749",
+        "label": "Chest pain"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P32Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0012180",
+        "label": "Cystic medial necrosis"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0004933",
+        "label": "Ascending aortic dissection"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P32Y"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001643",
+        "label": "Patent ductus arteriosus"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "O9x2HnAJtQKWSQMoyczm9u4Z",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:132900",
+          "label": "Aortic aneurysm, familial thoracic 4"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "man",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c2135GtoA_MYH11_NM_002474v3",
+                "geneContext": {
+                  "valueId": "HGNC:7569",
+                  "symbol": "MYH11"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_002474.3:c.2135G>A"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000016.10:g.15748092C>T"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_002465.1:p.(Arg712Gln)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr16",
+                  "pos": 15748092,
+                  "ref": "C",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:132900",
+        "label": "Aortic aneurysm, familial thoracic 4"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P32Y"
+        }
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-12T09:47:25.577758Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-12-09",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:30885847",
+        "description": "Familial Aortic Dissection in a Young Adult Caused by MYH11 Gene Mutation."
+      }
+    ]
+  }
+}
