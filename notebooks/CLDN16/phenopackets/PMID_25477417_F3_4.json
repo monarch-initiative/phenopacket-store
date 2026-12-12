@@ -18,6 +18,13 @@
     },
     {
       "type": {
+        "id": "HP:0000787",
+        "label": "Kidney stone"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
         "id": "HP:0000083",
         "label": "Renal insufficiency"
       }
@@ -31,28 +38,16 @@
     },
     {
       "type": {
-        "id": "HP:0000787",
-        "label": "Kidney stone"
+        "id": "HP:0002907",
+        "label": "Microscopic hematuria"
       },
       "excluded": true
     },
     {
       "type": {
-        "id": "HP:0002150",
-        "label": "Hypercalciuria"
-      },
-      "onset": {
-        "age": {
-          "iso8601duration": "P1Y2M"
-        }
+        "id": "HP:0000103",
+        "label": "Polyuria"
       }
-    },
-    {
-      "type": {
-        "id": "HP:0012608",
-        "label": "Hypermagnesiuria"
-      },
-      "excluded": true
     },
     {
       "type": {
@@ -68,22 +63,33 @@
     },
     {
       "type": {
+        "id": "HP:0002150",
+        "label": "Hypercalciuria"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P1Y2M"
+        }
+      }
+    },
+    {
+      "type": {
         "id": "HP:0005567",
         "label": "Renal magnesium wasting"
       }
     },
     {
       "type": {
-        "id": "HP:0100586",
-        "label": "Sterile pyuria"
-      }
+        "id": "HP:0012608",
+        "label": "Hypermagnesiuria"
+      },
+      "excluded": true
     },
     {
       "type": {
-        "id": "HP:0002907",
-        "label": "Microscopic hematuria"
-      },
-      "excluded": true
+        "id": "HP:0100586",
+        "label": "Sterile pyuria"
+      }
     },
     {
       "type": {
@@ -94,15 +100,41 @@
     },
     {
       "type": {
-        "id": "HP:0000103",
-        "label": "Polyuria"
-      }
+        "id": "HP:0002013",
+        "label": "Vomiting"
+      },
+      "excluded": true
+    },
+    {
+      "type": {
+        "id": "HP:0002027",
+        "label": "Abdominal pain"
+      },
+      "excluded": true
     },
     {
       "type": {
         "id": "HP:0001959",
         "label": "Polydipsia"
       }
+    },
+    {
+      "type": {
+        "id": "HP:0003165",
+        "label": "Elevated circulating parathyroid hormone level"
+      },
+      "onset": {
+        "age": {
+          "iso8601duration": "P1Y2M"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001508",
+        "label": "Failure to thrive"
+      },
+      "excluded": true
     },
     {
       "type": {
@@ -117,43 +149,11 @@
         "label": "Tetany"
       },
       "excluded": true
-    },
-    {
-      "type": {
-        "id": "HP:0002027",
-        "label": "Abdominal pain"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
-        "id": "HP:0002013",
-        "label": "Vomiting"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
-        "id": "HP:0001508",
-        "label": "Failure to thrive"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
-        "id": "HP:0003165",
-        "label": "Elevated circulating parathyroid hormone level"
-      },
-      "onset": {
-        "age": {
-          "iso8601duration": "P1Y2M"
-        }
-      }
     }
   ],
   "interpretations": [
     {
-      "id": "uvuijl9WSPW2FtbOEMRt8sL9",
+      "id": "gqhpVqS5BRBexjIr6UHcb96h",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -161,47 +161,6 @@
           "label": "Hypomagnesemia 3, renal"
         },
         "genomicInterpretations": [
-          {
-            "subjectOrBiosampleId": "F3.4",
-            "interpretationStatus": "CAUSATIVE",
-            "variantInterpretation": {
-              "acmgPathogenicityClassification": "PATHOGENIC",
-              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
-              "variationDescriptor": {
-                "id": "c492GtoT_CLDN16_NM_006580v4",
-                "geneContext": {
-                  "valueId": "HGNC:2037",
-                  "symbol": "CLDN16"
-                },
-                "expressions": [
-                  {
-                    "syntax": "hgvs.c",
-                    "value": "NM_006580.4:c.492G>T"
-                  },
-                  {
-                    "syntax": "hgvs.g",
-                    "value": "NC_000003.12:g.190408423G>T"
-                  },
-                  {
-                    "syntax": "hgvs.p",
-                    "value": "NP_006571.2:p.(Trp164Cys)"
-                  }
-                ],
-                "vcfRecord": {
-                  "genomeAssembly": "hg38",
-                  "chrom": "chr3",
-                  "pos": 190408423,
-                  "ref": "G",
-                  "alt": "T"
-                },
-                "moleculeContext": "genomic",
-                "allelicState": {
-                  "id": "GENO:0000135",
-                  "label": "heterozygous"
-                }
-              }
-            }
-          },
           {
             "subjectOrBiosampleId": "F3.4",
             "interpretationStatus": "CAUSATIVE",
@@ -242,6 +201,47 @@
                 }
               }
             }
+          },
+          {
+            "subjectOrBiosampleId": "F3.4",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c492GtoT_CLDN16_NM_006580v4",
+                "geneContext": {
+                  "valueId": "HGNC:2037",
+                  "symbol": "CLDN16"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_006580.4:c.492G>T"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000003.12:g.190408423G>T"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_006571.2:p.(Trp164Cys)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr3",
+                  "pos": 190408423,
+                  "ref": "G",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
           }
         ]
       }
@@ -261,7 +261,7 @@
     }
   ],
   "metaData": {
-    "created": "2026-11-22T05:09:12.969411Z",
+    "created": "2026-12-11T17:10:22.849705Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {

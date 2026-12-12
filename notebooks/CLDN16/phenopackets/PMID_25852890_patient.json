@@ -29,6 +29,24 @@
     },
     {
       "type": {
+        "id": "HP:0000103",
+        "label": "Polyuria"
+      },
+      "onset": {
+        "ontologyClass": {
+          "id": "HP:0003593",
+          "label": "Infantile onset"
+        }
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0000093",
+        "label": "Proteinuria"
+      }
+    },
+    {
+      "type": {
         "id": "HP:0002150",
         "label": "Hypercalciuria"
       }
@@ -48,30 +66,6 @@
     },
     {
       "type": {
-        "id": "HP:0000103",
-        "label": "Polyuria"
-      },
-      "onset": {
-        "ontologyClass": {
-          "id": "HP:0003593",
-          "label": "Infantile onset"
-        }
-      }
-    },
-    {
-      "type": {
-        "id": "HP:0001959",
-        "label": "Polydipsia"
-      },
-      "onset": {
-        "ontologyClass": {
-          "id": "HP:0003593",
-          "label": "Infantile onset"
-        }
-      }
-    },
-    {
-      "type": {
         "id": "HP:0000483",
         "label": "Astigmatism"
       },
@@ -79,15 +73,15 @@
     },
     {
       "type": {
-        "id": "HP:0000639",
-        "label": "Nystagmus"
+        "id": "HP:0000486",
+        "label": "Strabismus"
       },
       "excluded": true
     },
     {
       "type": {
-        "id": "HP:0000486",
-        "label": "Strabismus"
+        "id": "HP:0000639",
+        "label": "Nystagmus"
       },
       "excluded": true
     },
@@ -107,14 +101,20 @@
     },
     {
       "type": {
-        "id": "HP:0002149",
-        "label": "Hyperuricemia"
+        "id": "HP:0001959",
+        "label": "Polydipsia"
+      },
+      "onset": {
+        "ontologyClass": {
+          "id": "HP:0003593",
+          "label": "Infantile onset"
+        }
       }
     },
     {
       "type": {
-        "id": "HP:0002917",
-        "label": "Hypomagnesemia"
+        "id": "HP:0003165",
+        "label": "Elevated circulating parathyroid hormone level"
       }
     },
     {
@@ -126,20 +126,20 @@
     },
     {
       "type": {
-        "id": "HP:0003165",
-        "label": "Elevated circulating parathyroid hormone level"
+        "id": "HP:0002917",
+        "label": "Hypomagnesemia"
       }
     },
     {
       "type": {
-        "id": "HP:0000093",
-        "label": "Proteinuria"
+        "id": "HP:0002149",
+        "label": "Hyperuricemia"
       }
     }
   ],
   "interpretations": [
     {
-      "id": "q8MDODkI6wNt3WAMl4Bcz9o4",
+      "id": "uw7bewQMoAu7368jHmZkERLp",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -147,47 +147,6 @@
           "label": "Hypomagnesemia 3, renal"
         },
         "genomicInterpretations": [
-          {
-            "subjectOrBiosampleId": "patient",
-            "interpretationStatus": "CAUSATIVE",
-            "variantInterpretation": {
-              "acmgPathogenicityClassification": "PATHOGENIC",
-              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
-              "variationDescriptor": {
-                "id": "c130CtoT_CLDN16_NM_006580v4",
-                "geneContext": {
-                  "valueId": "HGNC:2037",
-                  "symbol": "CLDN16"
-                },
-                "expressions": [
-                  {
-                    "syntax": "hgvs.c",
-                    "value": "NM_006580.4:c.130C>T"
-                  },
-                  {
-                    "syntax": "hgvs.g",
-                    "value": "NC_000003.12:g.190402352C>T"
-                  },
-                  {
-                    "syntax": "hgvs.p",
-                    "value": "NP_006571.2:p.(Arg44Ter)"
-                  }
-                ],
-                "vcfRecord": {
-                  "genomeAssembly": "hg38",
-                  "chrom": "chr3",
-                  "pos": 190402352,
-                  "ref": "C",
-                  "alt": "T"
-                },
-                "moleculeContext": "genomic",
-                "allelicState": {
-                  "id": "GENO:0000135",
-                  "label": "heterozygous"
-                }
-              }
-            }
-          },
           {
             "subjectOrBiosampleId": "patient",
             "interpretationStatus": "CAUSATIVE",
@@ -228,6 +187,47 @@
                 }
               }
             }
+          },
+          {
+            "subjectOrBiosampleId": "patient",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c130CtoT_CLDN16_NM_006580v4",
+                "geneContext": {
+                  "valueId": "HGNC:2037",
+                  "symbol": "CLDN16"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_006580.4:c.130C>T"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000003.12:g.190402352C>T"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_006571.2:p.(Arg44Ter)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr3",
+                  "pos": 190402352,
+                  "ref": "C",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
           }
         ]
       }
@@ -248,7 +248,7 @@
     }
   ],
   "metaData": {
-    "created": "2026-11-22T05:09:12.973148Z",
+    "created": "2026-12-11T17:10:22.850265Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {
