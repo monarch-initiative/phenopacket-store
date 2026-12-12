@@ -86,7 +86,7 @@
     {
       "type": {
         "id": "HP:0001511",
-        "label": "Intrauterine growth retardation"
+        "label": "Fetal growth restriction"
       },
       "onset": {
         "ontologyClass": {
@@ -151,7 +151,7 @@
   ],
   "interpretations": [
     {
-      "id": "3aBnWZtXkR5r8d6yWchSzfWm",
+      "id": "Zgzw3kJro6wjXUvhq8LyqO7g",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -159,47 +159,6 @@
           "label": "Congenital disorder of glycosylation, type 1bb "
         },
         "genomicInterpretations": [
-          {
-            "subjectOrBiosampleId": "Patient",
-            "interpretationStatus": "CAUSATIVE",
-            "variantInterpretation": {
-              "acmgPathogenicityClassification": "PATHOGENIC",
-              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
-              "variationDescriptor": {
-                "id": "c441minus24AtoG_DHDDS_NM_205861v3",
-                "geneContext": {
-                  "valueId": "HGNC:20603",
-                  "symbol": "DHDDS"
-                },
-                "expressions": [
-                  {
-                    "syntax": "hgvs.c",
-                    "value": "NM_205861.3:c.441-24A>G"
-                  },
-                  {
-                    "syntax": "hgvs.g",
-                    "value": "NC_000001.11:g.26447535A>G"
-                  },
-                  {
-                    "syntax": "hgvs.p",
-                    "value": "NP_995583.1:p.?"
-                  }
-                ],
-                "vcfRecord": {
-                  "genomeAssembly": "hg38",
-                  "chrom": "chr1",
-                  "pos": 26447535,
-                  "ref": "A",
-                  "alt": "G"
-                },
-                "moleculeContext": "genomic",
-                "allelicState": {
-                  "id": "GENO:0000135",
-                  "label": "heterozygous"
-                }
-              }
-            }
-          },
           {
             "subjectOrBiosampleId": "Patient",
             "interpretationStatus": "CAUSATIVE",
@@ -240,6 +199,47 @@
                 }
               }
             }
+          },
+          {
+            "subjectOrBiosampleId": "Patient",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c441minus24AtoG_DHDDS_NM_205861v3",
+                "geneContext": {
+                  "valueId": "HGNC:20603",
+                  "symbol": "DHDDS"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_205861.3:c.441-24A>G"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000001.11:g.26447535A>G"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_995583.1:p.?"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr1",
+                  "pos": 26447535,
+                  "ref": "A",
+                  "alt": "G"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
           }
         ]
       }
@@ -260,14 +260,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-06-08T07:16:01.266894Z",
+    "created": "2026-12-12T09:54:36.511700Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-02-16",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -296,7 +296,7 @@
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
       }
     ],
-    "phenopacketSchemaVersion": "2",
+    "phenopacketSchemaVersion": "2.0.2",
     "externalReferences": [
       {
         "id": "PMID:27343064",

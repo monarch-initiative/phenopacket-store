@@ -184,7 +184,7 @@
     {
       "type": {
         "id": "HP:0001511",
-        "label": "Intrauterine growth retardation"
+        "label": "Fetal growth restriction"
       },
       "onset": {
         "ontologyClass": {
@@ -271,7 +271,7 @@
   ],
   "interpretations": [
     {
-      "id": "GsHo0oHVXfq6rluWbKm4HCTx",
+      "id": "DT5TQsVqARTWNeSKaE103ayE",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -279,47 +279,6 @@
           "label": "Neurocardiorenal malformation syndrome"
         },
         "genomicInterpretations": [
-          {
-            "subjectOrBiosampleId": "Individual 2",
-            "interpretationStatus": "CAUSATIVE",
-            "variantInterpretation": {
-              "acmgPathogenicityClassification": "PATHOGENIC",
-              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
-              "variationDescriptor": {
-                "id": "c153dup_TM2D3_NM_078474v3",
-                "geneContext": {
-                  "valueId": "HGNC:24128",
-                  "symbol": "TM2D3"
-                },
-                "expressions": [
-                  {
-                    "syntax": "hgvs.c",
-                    "value": "NM_078474.3:c.153dup"
-                  },
-                  {
-                    "syntax": "hgvs.g",
-                    "value": "NC_000015.10:g.101651712dup"
-                  },
-                  {
-                    "syntax": "hgvs.p",
-                    "value": "NP_510883.2:p.(Val52SerfsTer9)"
-                  }
-                ],
-                "vcfRecord": {
-                  "genomeAssembly": "hg38",
-                  "chrom": "chr15",
-                  "pos": 101651711,
-                  "ref": "C",
-                  "alt": "CT"
-                },
-                "moleculeContext": "genomic",
-                "allelicState": {
-                  "id": "GENO:0000135",
-                  "label": "heterozygous"
-                }
-              }
-            }
-          },
           {
             "subjectOrBiosampleId": "Individual 2",
             "interpretationStatus": "CAUSATIVE",
@@ -360,6 +319,47 @@
                 }
               }
             }
+          },
+          {
+            "subjectOrBiosampleId": "Individual 2",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c153dup_TM2D3_NM_078474v3",
+                "geneContext": {
+                  "valueId": "HGNC:24128",
+                  "symbol": "TM2D3"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_078474.3:c.153dup"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000015.10:g.101651712dup"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_510883.2:p.(Val52SerfsTer9)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr15",
+                  "pos": 101651711,
+                  "ref": "C",
+                  "alt": "CT"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
           }
         ]
       }
@@ -380,14 +380,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-01-02T16:11:04.583109Z",
+    "created": "2026-12-12T09:54:38.647438Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2025-11-24",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -398,14 +398,6 @@
         "version": "2025-07-25",
         "namespacePrefix": "GENO",
         "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
-      },
-      {
-        "id": "so",
-        "name": "Sequence types and features ontology",
-        "url": "http://purl.obolibrary.org/obo/so.owl",
-        "version": "2024-11-18",
-        "namespacePrefix": "SO",
-        "iriPrefix": "http://purl.obolibrary.org/obo/SO_"
       },
       {
         "id": "omim",
