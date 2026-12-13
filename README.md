@@ -71,3 +71,7 @@ Pull requests with additional notebooks in the same style are welcome.
 If you use Phenopacket Store in a scientific publication, we would appreciate citations to the following paper:
 
 [A corpus of GA4GH phenopackets: Case-level phenotyping for genomic diagnostics and discovery](https://www.cell.com/hgg-advances/fulltext/S2666-2477(24)00111-8), Danis et al., Human Genetics and Genomics Advances, Volume 6, Issue 1, 100371
+
+
+## Pending
+We have some annotations that are for genes awaiting confirmation by OMIM. We keep these in the pending folder. In general, they are difficult to use for benchmarking.
