@@ -85,13 +85,97 @@
   ],
   "interpretations": [
     {
-      "id": "o7H5qLVFBOK2co0evhtp3ymD",
+      "id": "LIDnUsHvY1xob8QG9A7InH09",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
           "id": "OMIM:621587",
           "label": "Retinitis pigmentosa 107"
-        }
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "Family F2 individual 1",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c337CtoT_CFAP20_NM_013242v3",
+                "geneContext": {
+                  "valueId": "HGNC:29523",
+                  "symbol": "CFAP20"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_013242.3:c.337C>T"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000016.10:g.58115397G>A"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_037374.1:p.(Arg113Trp)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr16",
+                  "pos": 58115397,
+                  "ref": "G",
+                  "alt": "A"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          },
+          {
+            "subjectOrBiosampleId": "Family F2 individual 1",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c397del_CFAP20_NM_013242v3",
+                "geneContext": {
+                  "valueId": "HGNC:29523",
+                  "symbol": "CFAP20"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_013242.3:c.397del"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000016.10:g.58115337del"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_037374.1:p.(Gln133SerfsTer5)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr16",
+                  "pos": 58115336,
+                  "ref": "TG",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
       }
     }
   ],
@@ -104,14 +188,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-07-28T20:24:33.967291Z",
+    "created": "2026-12-14T07:01:20.784163Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-06-23",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },

@@ -177,13 +177,56 @@
   ],
   "interpretations": [
     {
-      "id": "wEcyyeslAbQtPnEDa3xRUWNO",
+      "id": "7mFnQGYw8WBhSdXs5Mo2NvnL",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
           "id": "OMIM:621666",
           "label": "Congenital fibrosis of extraocular muscles 3A2, syndromic, with joint contractures, developmental delay, and peripheral neuropathy"
-        }
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "Subject VI",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c785GtoA_TUBB3_NM_006086v4",
+                "geneContext": {
+                  "valueId": "HGNC:20772",
+                  "symbol": "TUBB3"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_006086.4:c.785G>A"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000016.10:g.89935236G>A"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_006077.2:p.(Arg262His)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr16",
+                  "pos": 89935236,
+                  "ref": "G",
+                  "alt": "A"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
       }
     }
   ],
@@ -202,7 +245,7 @@
     }
   ],
   "metaData": {
-    "created": "2026-12-12T09:54:38.554092Z",
+    "created": "2026-12-14T05:49:33.884820Z",
     "createdBy": "0000-0002-0736-9199",
     "resources": [
       {
