@@ -1,0 +1,164 @@
+{
+  "id": "PMID_16432188_Subject_V_6",
+  "subject": {
+    "id": "Subject V-6",
+    "timeAtLastEncounter": {
+      "age": {
+        "iso8601duration": "P47Y"
+      }
+    },
+    "sex": "MALE"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0031333",
+        "label": "Myocardial sarcomeric disarray"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001685",
+        "label": "Myocardial fibrosis"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0012663",
+        "label": "Mildly reduced left ventricular ejection fraction"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0025077",
+        "label": "Decreased QRS voltage"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:6001160",
+        "label": "Abnormal R wave"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0004751",
+        "label": "Paroxysmal ventricular tachycardia"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0001635",
+        "label": "Congestive heart failure"
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "oVpHiOL6enL3s0QNyEBVUSBp",
+      "progressStatus": "SOLVED",
+      "diagnosis": {
+        "disease": {
+          "id": "OMIM:609909",
+          "label": "Cardiomyopathy, dilated, 1P"
+        },
+        "genomicInterpretations": [
+          {
+            "subjectOrBiosampleId": "Subject V-6",
+            "interpretationStatus": "CAUSATIVE",
+            "variantInterpretation": {
+              "acmgPathogenicityClassification": "PATHOGENIC",
+              "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
+              "variationDescriptor": {
+                "id": "c37AGA_1__PLN_NM_002667v5",
+                "geneContext": {
+                  "valueId": "HGNC:9080",
+                  "symbol": "PLN"
+                },
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_002667.5:c.37AGA[1]"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000006.12:g.118558958_118558963AGA[2]"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_002658.1:p.(Arg14del)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr6",
+                  "pos": 118558956,
+                  "ref": "TAAG",
+                  "alt": "T"
+                },
+                "moleculeContext": "genomic",
+                "allelicState": {
+                  "id": "GENO:0000135",
+                  "label": "heterozygous"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "diseases": [
+    {
+      "term": {
+        "id": "OMIM:609909",
+        "label": "Cardiomyopathy, dilated, 1P"
+      }
+    }
+  ],
+  "metaData": {
+    "created": "2026-12-14T04:46:17.465958Z",
+    "createdBy": "0000-0002-0736-9199",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "human phenotype ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2026-12-09",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      },
+      {
+        "id": "geno",
+        "name": "Genotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/geno.owl",
+        "version": "2025-07-25",
+        "namespacePrefix": "GENO",
+        "iriPrefix": "http://purl.obolibrary.org/obo/GENO_"
+      },
+      {
+        "id": "omim",
+        "name": "An Online Catalog of Human Genes and Genetic Disorders",
+        "url": "https://www.omim.org",
+        "version": "06/01/25",
+        "namespacePrefix": "OMIM",
+        "iriPrefix": "https://www.omim.org/entry/"
+      },
+      {
+        "id": "hgnc",
+        "name": "HUGO Gene Nomenclature Committee",
+        "url": "https://www.genenames.org",
+        "version": "06/01/25",
+        "namespacePrefix": "HGNC",
+        "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0.2",
+    "externalReferences": [
+      {
+        "id": "PMID:16432188",
+        "description": "A mutation in the human phospholamban gene, deleting arginine 14, results in lethal, hereditary cardiomyopathy."
+      }
+    ]
+  }
+}
