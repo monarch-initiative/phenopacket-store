@@ -170,8 +170,8 @@
     },
     {
       "type": {
-        "id": "HP:0005366",
-        "label": "Recurrent streptococcus pneumoniae infections"
+        "id": "HP:0020096",
+        "label": "Recurrent streptococcal infections"
       }
     },
     {
@@ -272,17 +272,33 @@
               "acmgPathogenicityClassification": "PATHOGENIC",
               "therapeuticActionability": "UNKNOWN_ACTIONABILITY",
               "variationDescriptor": {
-                "id": "PIK3CD_SV_p_E1021K",
-                "label": "p.E1021K",
+                "id": "c3061GtoA_PIK3CD_NM_005026v5",
                 "geneContext": {
                   "valueId": "HGNC:8977",
                   "symbol": "PIK3CD"
                 },
-                "moleculeContext": "genomic",
-                "structuralType": {
-                  "id": "SO:1000183",
-                  "label": "chromosome_structure_variation"
+                "expressions": [
+                  {
+                    "syntax": "hgvs.c",
+                    "value": "NM_005026.5:c.3061G>A"
+                  },
+                  {
+                    "syntax": "hgvs.g",
+                    "value": "NC_000001.11:g.9726972G>A"
+                  },
+                  {
+                    "syntax": "hgvs.p",
+                    "value": "NP_005017.3:p.(Glu1021Lys)"
+                  }
+                ],
+                "vcfRecord": {
+                  "genomeAssembly": "hg38",
+                  "chrom": "chr1",
+                  "pos": 9726972,
+                  "ref": "G",
+                  "alt": "A"
                 },
+                "moleculeContext": "genomic",
                 "allelicState": {
                   "id": "GENO:0000135",
                   "label": "heterozygous"
@@ -302,7 +318,7 @@
       },
       "onset": {
         "age": {
-          "iso8601duration": "P8Y"
+          "iso8601duration": "P8M"
         }
       }
     }
@@ -342,14 +358,6 @@
         "version": "06/01/25",
         "namespacePrefix": "HGNC",
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
-      },
-      {
-        "id": "so",
-        "name": "Sequence types and features ontology",
-        "url": "http://purl.obolibrary.org/obo/so.owl",
-        "version": "2024-11-18",
-        "namespacePrefix": "SO",
-        "iriPrefix": "http://purl.obolibrary.org/obo/SO_"
       }
     ],
     "phenopacketSchemaVersion": "2",
